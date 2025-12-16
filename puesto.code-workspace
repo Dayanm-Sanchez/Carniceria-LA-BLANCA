@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "C:/Users/aylda/Downloads/utc"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "puesto"
+	}
+}
